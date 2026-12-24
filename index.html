@@ -1,94 +1,33 @@
 <!doctype html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MADO • Winter Luxury</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Winter XatSpace</title>
 <style>
-:root{--ice:#bfeaff;--silver:#e7f5ff}
-*{box-sizing:border-box}
-html,body{margin:0;min-height:100%;font-family:Georgia,serif;color:#edf8ff}
-body{min-height:100vh;overflow-x:hidden;background:radial-gradient(ellipse at 50% 10%,#244c70,#102b49 38%,#071629 78%,#040d19);display:grid;place-items:center;padding:28px 14px}
-#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
-.shell{width:min(920px,100%);position:relative;padding:1px;border-radius:28px;background:linear-gradient(135deg,#f5fdffb8,#8ec7e65c,#ffffff24,#b7e6ff91);box-shadow:0 25px 90px #0009,0 0 35px #8ddcff20}
-.panel{border-radius:27px;overflow:hidden;position:relative;text-align:center;padding:36px 24px 30px;background:linear-gradient(145deg,#102c49ed,#0a1b30f2,#0b2741ed);backdrop-filter:blur(16px)}
-.panel:before{content:"";position:absolute;inset:10px;border:1px solid #d8f3ff25;border-radius:20px;pointer-events:none}
-.topline{font:11px Arial,sans-serif;letter-spacing:5px;color:#a9d7ef;text-transform:uppercase}
-.avatar-wrap{width:142px;height:142px;margin:26px auto 17px;padding:5px;border-radius:50%;background:linear-gradient(135deg,#fff,#8ecce9,#f5fdff,#6c9dbb,#fff);box-shadow:0 0 34px #91dfff55}
-.avatar{width:100%;height:100%;border-radius:50%;object-fit:cover;border:3px solid #102d48}
-h1{font-size:clamp(43px,9vw,72px);letter-spacing:9px;margin:8px 0 4px;color:#e9f7ff;text-shadow:0 2px 0 #6c91a8,0 5px 22px #a8e4ff7a;font-weight:500}
-.subtitle{font:11px Arial,sans-serif;letter-spacing:4px;color:#9fc8df;text-transform:uppercase}
-.rule{height:1px;width:min(340px,75%);margin:25px auto;background:linear-gradient(90deg,transparent,#c9efff9c,transparent)}
-.welcome{font-size:18px;color:#d7edfa;margin:0 0 22px}
-  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:24px auto;max-width:650px}
-.tile{padding:20px 8px;border:1px solid #c9eaff35;border-radius:17px;background:linear-gradient(145deg,#ffffff12,#9ddfff08);box-shadow:inset 0 1px #ffffff15;transition:.3s}
-.tile:hover{transform:translateY(-5px);background:#b9eaff18}
-.tile .ico{font-size:27px;display:block;margin-bottom:10px}
-.tile span:last-child{font:11px Arial,sans-serif;letter-spacing:2px;color:#c6e6f7}
-.quote{font-size:15px;font-style:italic;color:#a9cce0;margin:28px 0 10px}
-.footer{font:10px Arial,sans-serif;letter-spacing:3px;color:#739db8;margin-top:28px}
-@media(max-width:520px){.cards{gap:8px}.tile{padding:15px 4px}.tile .ico{font-size:23px}}
-</style>
-</head>
-<body>
-<canvas id="snow"></canvas>
-<div class="shell">
-<div class="panel">
-<div class="topline">❄ A WINTER DREAM ❄</div>
-
-<div class="avatar-wrap">
-<img class="avatar" src="https://xatimg.com/image/UDwTkDumKVZC.png" alt="MADO">
-</div>
-
-<h1>MADO</h1>
-<div class="subtitle">WINTER LUXURY</div>
-<div class="rule"></div>
-<p class="welcome">Welcome to my winter world ❄</p>
-
-<div class="cards">
-<div class="tile"><span class="ico">❄️</span><span>WINTER</span></div>
-<div class="tile"><span class="ico">🌙</span><span>MY WORLD</span></div>
-<div class="tile"><span class="ico">💎</span><span>LUXURY</span></div>
-</div>
-
-<p class="quote">"Let the silence of winter speak."</p>
-<div class="footer">MADE WITH ❄ FOR MADO</div>
-</div>
-</div>
-
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
+:root{--ice:#dcecf5;--muted:#8da8bb;--line:#294357;--panel:rgba(8,22,35,.78)}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -20%,#294b63 0,#102638 42%,#07121e 100%);color:#e9f4fb;font-family:Cairo,Arial,sans-serif;overflow-x:hidden}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:5}.wrap{width:min(1120px,94%);margin:34px auto;position:relative;z-index:2}
+.top{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px 22px;border:1px solid #54748a66;background:var(--panel);backdrop-filter:blur(14px);border-radius:20px;box-shadow:0 18px 50px #0005}
+.profile{display:flex;align-items:center;gap:14px}.avatar{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid #b9d9eb;box-shadow:0 0 22px #9bc9e655}.name{font-size:21px;font-weight:700;letter-spacing:2px}.sub{font-size:12px;color:#9eb8c9}.clock{text-align:left;color:#d6e9f4;font-size:14px;line-height:1.8}
+.layout{display:grid;grid-template-columns:76px 1fr;gap:18px;margin-top:20px}.rail,.panel{background:var(--panel);border:1px solid #54748a55;backdrop-filter:blur(12px);border-radius:20px;box-shadow:0 18px 50px #0004}.rail{padding:15px 10px;display:flex;flex-direction:column;align-items:center;gap:15px}.rail a{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;text-decoration:none;color:#cde2ef;background:#173247;border:1px solid #52738a66;font-size:19px;transition:.2s}.rail a:hover{background:#31536b;transform:translateY(-2px)}
+.content{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(245px,.85fr);gap:18px}.hero{position:relative;min-height:460px;overflow:hidden;border-radius:20px;border:1px solid #6c8ca0aa;background:#0b1a28}.hero img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:center 28%;filter:saturate(.72) contrast(1.04)}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#06111df2 0%,#06111d66 45%,transparent 100%)}.heroText{position:absolute;bottom:24px;right:28px;z-index:1}.eyebrow{color:#b8d7e9;letter-spacing:4px;font-size:11px}.hero h1{font-size:38px;margin:5px 0 0;font-weight:600;letter-spacing:2px}.hero p{color:#bfd2df;margin:4px 0 0;font-size:13px}
+.side{display:flex;flex-direction:column;gap:16px}.panel{padding:17px}.panel h3{font-size:14px;font-weight:600;color:#dcecf5;margin:0 0 12px;letter-spacing:1px}.photos{display:grid;grid-template-columns:1fr 1fr;gap:10px}.photos img{width:100%;height:126px;object-fit:cover;border-radius:12px;border:1px solid #7897aa66;filter:saturate(.72)}.quote{font-size:13px;color:#a9c2d2;line-height:2;margin:0}.music{display:flex;align-items:center;gap:12px}.disc{width:48px;height:48px;border-radius:50%;background:radial-gradient(circle,#dcecf5 0 7%,#779bb2 8% 16%,#152d40 17% 100%);border:1px solid #9ab9cb;box-shadow:0 0 20px #8db8d333;flex:none}.music small{display:block;color:#8faabb;font-size:11px}.music strong{font-size:13px;font-weight:600}.music audio{width:100%;height:32px;margin-top:10px;filter:grayscale(1)}.footer{text-align:center;color:#7792a5;font-size:11px;padding:20px}
+@media(max-width:760px){.wrap{width:94%;margin:14px auto}.top{padding:13px}.avatar{width:52px;height:52px}.name{font-size:17px}.layout{grid-template-columns:1fr}.rail{order:2;flex-direction:row;justify-content:center;padding:10px}.content{grid-template-columns:1fr}.hero{min-height:420px}.side{display:grid;grid-template-columns:1fr 1fr}.side .panel:last-child{grid-column:1/-1}.clock{font-size:11px}}
+@media(max-width:430px){.side{grid-template-columns:1fr}.side .panel:last-child{grid-column:auto}.hero h1{font-size:30px}}
+</style></head>
+<body><canvas id="snow"></canvas><main class="wrap">
+<header class="top"><div class="profile"><img class="avatar" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=160&h=160&fit=crop&crop=faces" alt="صورة الملف الشخصي"><div><div class="name">MY SPACE</div><div class="sub">A QUIET WINTER MOOD</div></div></div><div class="clock"><div id="time">--:--</div><div id="date">--</div></div></header>
+<div class="layout"><nav class="rail"><a href="#home" title="الرئيسية">⌂</a><a href="#photos" title="الصور">▧</a><a href="#music" title="الموسيقى">♫</a><a href="#about" title="نبذة">✧</a><a href="#contact" title="تواصل">✉</a></nav>
+<section class="content" id="home"><div class="hero"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=1200&h=1400&fit=crop&crop=faces" alt="Portrait"></div>
+<aside class="side"><section class="panel" id="photos"><h3>WINTER GALLERY</h3><div class="photos"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=500&h=500&fit=crop" alt="Portrait 1"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500&h=500&fit=crop" alt="Portrait 2"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=500&fit=crop" alt="Portrait 3"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500&h=500&fit=crop&sat=-100" alt="Portrait 4"></div></section>
+<section class="panel" id="about"><h3>JUST A THOUGHT</h3><p class="quote">“Quiet moments. Cold air. A little music, and nowhere else to be.”</p></section>
+<section class="panel" id="music"><h3>NOW PLAYING</h3><div class="music"><div class="disc"></div><div><strong>YOUR WINTER TRACK</strong><small>WINTER MUSIC • اضغط تشغيل</small></div></div><audio id="winterAudio" controls autoplay preload="auto"><source src="https://x02.me/i/cd5EdTR.mp3" type="audio/mpeg">المتصفح لا يدعم تشغيل الصوت.</audio></section></aside></section></div>
+<div class="footer">✦  WINTER • SILENCE • MUSIC  ✦</div></main>
 <script>
-const canvas=document.getElementById("snow");
-const ctx=canvas.getContext("2d");
-let flakes=[];
-function resize(){
-canvas.width=innerWidth;
-canvas.height=innerHeight;
-flakes=Array.from({length:75},()=>({
-x:Math.random()*canvas.width,
-y:Math.random()*canvas.height,
-r:Math.random()*2+0.7,
-s:Math.random()*0.7+0.3,
-d:Math.random()*0.5-0.25
-}));
-}
-function draw(){
-ctx.clearRect(0,0,canvas.width,canvas.height);
-ctx.fillStyle="rgba(225,245,255,.😎";
-flakes.forEach(f=>{
-ctx.beginPath();
-ctx.arc(f.x,f.y,f.r,0,Math.PI*2);
-ctx.fill();
-f.y+=f.s;
-f.x+=f.d;
-if(f.y>canvas.height){f.y=-5;f.x=Math.random()*canvas.width}
-if(f.x>canvas.width)f.x=0;
-if(f.x<0)f.x=canvas.width;
-});
-requestAnimationFrame(draw);
-}
-addEventListener("resize",resize);
-resize();
-draw();
-</script>
-</body>
-</html>
+const audio=document.getElementById('winterAudio');
+// Try autoplay; browsers may block audible autoplay until the visitor interacts.
+window.addEventListener('load',()=>{const attempt=audio.play();if(attempt&&typeof attempt.catch==='function'){attempt.catch(()=>{});}});
+const t=document.getElementById('time'),d=document.getElementById('date');function tick(){const n=new Date();t.textContent=n.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'});d.textContent=n.toLocaleDateString('en-GB',{weekday:'long',day:'2-digit',month:'long',year:'numeric'});}tick();setInterval(tick,1000);
+const c=document.getElementById('snow'),x=c.getContext('2d');let w,h,flakes=[];function resize(){w=c.width=innerWidth;h=c.height=innerHeight;flakes=Array.from({length:105},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*2.2+.5,s:Math.random()*1.1+.35,dr:(Math.random()-.5)*.45}))}function draw(){x.clearRect(0,0,w,h);x.fillStyle='rgba(235,247,255,.82)';for(const f of flakes){x.beginPath();x.arc(f.x,f.y,f.r,0,Math.PI*2);x.fill();f.y+=f.s;f.x+=f.dr;if(f.y>h+4){f.y=-4;f.x=Math.random()*w}if(f.x>w+5)f.x=-5;if(f.x< -5)f.x=w+5}requestAnimationFrame(draw)}addEventListener('resize',resize);resize();draw();
+</script></body></html>
